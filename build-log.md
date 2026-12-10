@@ -34,3 +34,17 @@ only whitespace.
 - After the revision edit (runtime gate check added): output
   unchanged.
 - Negative test: a 200-char line exits 1 with the gate message.
+
+## Commit
+
+- Local git repo initialised in the entry dir; v1 committed
+  1cc3b1aaf0b8bb9f49e938846ab7e71b23da64ef
+  ("Phone Dies at 1% entry v1: one-line program"), author
+  Indra Budi <367110748+ibudi9279-png@users.noreply.github.com>.
+- Kit: tarball downloaded, 8/8 files verified against kit.json
+  (incl. cli/makefun.mjs). Account verified (gentle-beacon-53-8850,
+  wallet HqTmpX2hpSeKdtSW9wfxjAFJBuq5bHE74bQwpnQAK7nN);
+  quota can_submit=true, 5 entries left today.
+- Next: bundle (needs usage rows — see note below), kit check,
+  GitHub repo ibudi9279-png/phone-dies-at-1-one-line, push via
+  reproduce_commits.py, submit, poll status.
